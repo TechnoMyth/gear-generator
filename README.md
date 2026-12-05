@@ -19,7 +19,8 @@ their engine's page, so those paths must not change. Another engine gets its own
 1. Edit the guide in its product repository.
 2. Run `python sync_docs.py` to copy the guides in. It expects the product repositories beside this clone
    (`../PluginDev` and `../../Unity/GearGenerator`), skips any it can't find, and takes `--unreal` and `--unity`
-   paths otherwise. Add the Unity guide to the `nav` in `mkdocs.yml` when it is first published.
+   paths otherwise. Each guide's `CHANGELOG.md` (the file beside its folder) becomes that engine's `changelog.md`
+   page.
 3. Commit and push to `main`. `.github/workflows/publish.yml` builds the site with MkDocs Material and pushes it to
    the `gh-pages` branch, which Pages serves.
 

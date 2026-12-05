@@ -24,4 +24,8 @@ for engine, source in (("unreal", args.unreal), ("unity", args.unity)):
     if os.path.isdir(target):
         shutil.rmtree(target)
     shutil.copytree(source, target)
+    # The changelog beside the guide becomes its changelog page, which the Unity package links to
+    changelog = os.path.join(source, "..", "CHANGELOG.md")
+    if os.path.isfile(changelog):
+        shutil.copyfile(changelog, os.path.join(target, "changelog.md"))
     print(f"{engine}: copied {source} to {target}")
