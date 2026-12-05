@@ -2,18 +2,24 @@ site_name: Gear Generator
 site_url: https://docs.technomyth.com/gear-generator/
 repo_url: https://github.com/TechnoMyth/gear-generator
 site_description: Procedural gears, gear trains and planetary gear sets for game engines
-copyright: Copyright TechnoMyth
+copyright: © TechnoMyth
 docs_dir: docs
 theme:
   name: material
+  logo: assets/technomyth-lockup-bar.svg
+  favicon: assets/technomyth-cube-simple.svg
+  font:
+    text: Inter
   features:
     - navigation.sections
     - toc.follow
     - search.highlight
   palette:
     - scheme: slate
-      primary: amber
-      accent: deep orange
+      primary: custom
+      accent: custom
+extra_css:
+  - stylesheets/extra.css
 markdown_extensions:
   - tables
   - toc:
