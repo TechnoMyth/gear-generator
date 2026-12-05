@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap");
+
+/* TechnoMyth brand colours: dark ground, amber accent, steel for technical detail */
+[data-md-color-scheme="slate"] {
+  --md-hue: 215;
+  --md-default-bg-color: #0B0E13;
+  --md-code-bg-color: #151A21;
+  --md-footer-bg-color: #12171E;
+  --md-footer-bg-color--dark: #0B0E13;
+  --md-typeset-a-color: #FFC107;
+  --md-typeset-table-color: #252C36;
+}
+
+:root {
+  --md-primary-fg-color: #12171E;
+  --md-primary-fg-color--light: #252C36;
+  --md-primary-fg-color--dark: #0B0E13;
+  --md-primary-bg-color: #E8ECF1;
+  --md-primary-bg-color--light: #A9B1BB;
+  --md-accent-fg-color: #FFC107;
+  --md-accent-fg-color--transparent: rgba(255, 193, 7, 0.1);
+}
+
+.md-header {
+  border-bottom: 1px solid #252C36;
+}
+
+.md-tabs {
+  background-color: #12171E;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-header__title {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  color: #E8ECF1;
+}
+
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 500;
+}
+
+.md-nav__link--active,
+.md-nav__link:is(:focus, :hover) {
+  color: #FFC107;
+}
+
+.md-typeset :focus-visible {
+  outline-color: #8DB4DE;
+}
+
+/* The TechnoMyth lockup at every width, then the product name after a divider */
+.md-header__button.md-logo {
+  display: inline-block;
+}
+
+/* On narrow screens the menu button stays first, before the lockup */
+.md-header__button[for="__drawer"] {
+  order: -1;
+}
+
+.md-header__button.md-logo img {
+  height: 1.6rem;
+  width: auto;
+}
+
+.md-header__title {
+  margin-left: 0.4rem;
+  border-left: 1px solid #252C36;
+  padding-left: 0.8rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-header__button.md-logo img {
+    height: 1.1rem;
+  }
+
+  .md-header__title {
+    padding-left: 0.6rem;
+  }
+}
