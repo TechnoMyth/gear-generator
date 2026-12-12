@@ -1,6 +1,6 @@
 # Gear Generator user guide
 
-Gear Generator makes gears procedurally in Unreal Engine 5.6 to 5.8. This guide covers placing and shaping gears,
+Gear Generator makes gears procedurally in Unreal Engine 5.6 to 5.9. This guide covers placing and shaping gears,
 linking them into trains, planetary gear sets, attaching things to gears, baking for shipping, the settings, the
 Blueprint and C++ API, the included material, and the Showcase map.
 

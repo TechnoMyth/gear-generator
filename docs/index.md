@@ -9,7 +9,7 @@ everything to meshes for shipping.
 
 ## Choose your engine
 
-- **[Unreal Engine](unreal/index.md)**: the Gear Generator plugin for Unreal Engine 5.6, 5.7 and 5.8, on Win64 and
+- **[Unreal Engine](unreal/index.md)**: the Gear Generator plugin for Unreal Engine 5.6, 5.7, 5.8 and 5.9, on Win64 and
   Android.
 - **[Unity](unity/index.md)**: the Gear Generator package for Unity 6.3 LTS and later, with URP, HDRP and the
   Built-in Render Pipeline.
