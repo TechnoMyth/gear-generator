@@ -357,9 +357,9 @@ material; give it any material through its Mesh child's **Mesh Renderer**, or th
 
 Gear meshes have UVs laid out evenly across their faces and walls, so tiling textures and noise turn with the gear.
 
-The Showcase sample has aged-metal materials for each pipeline: **Brass**, **Bronze**, **Copper**, **Steel**,
-**Blued Steel** and **Wood**. Their tarnish, patina and grain are baked into their textures, so they use each
-pipeline's standard Lit (or Standard) shader and can be copied into your project.
+The Showcase sample has aged-metal materials for each pipeline: **Brass**, **Bronze**, **Copper** and **Blued
+Steel**. Their tarnish and patina are baked into their textures, so they use each pipeline's standard Lit (or
+Standard) shader and can be copied into your project.
 
 ## The Showcase sample
 
@@ -374,9 +374,9 @@ Import it from the Package Manager: select **Gear Generator**, open the **Sample
 
 The other pipelines' folders aren't used and can be deleted. The scenes have:
 
-- **Skeleton clock**: an eight-gear train turns the seconds, minute and hour hands, which are parented to their
-  gears' Sockets. `ShowcaseClock` starts it at the current time; it then runs at 60 times normal speed. Set its
-  **Speedup** to 1 for real time.
+- **Skeleton clock**: in a floating brass frame, an eight-gear train turns the seconds, minute and hour hands, which
+  are parented to their gears' Sockets. `ShowcaseClock` starts it at the current time; it then runs at 60 times normal
+  speed. Set its **Speedup** to 1 for real time.
 - **Planetary gear set**: the sun drives and the ring is fixed. A spokes-only arm parented to the Carrier turns with
   the carrier.
 - **Gear train**: external, same-shaft and internal couplings.
